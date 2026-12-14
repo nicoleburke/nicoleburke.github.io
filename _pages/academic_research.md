@@ -47,8 +47,11 @@ layout: splash
   <div class="card-title">Social Network Size Predicts Perspective-Taking</div>
     
     <div class="card-body">
-        <a href="https://www.frontiersin.org/journals/developmental-psychology/articles/10.3389/fdpys.2023.1221056/full?utm_source=F-NTF&utm_medium=EMLX&utm_campaign=PRD_FEOPS_20170000_ARTICLE" target="_blank" style="display: inline-flex; align-items: center; color: #2c4a52; font-weight: 600; text-decoration: none; border-bottom: 2px solid #c5ecf2; padding-bottom: 2px; transition: color 0.2s ease;" onmouseover="this.style.color='#4a7c8a'; this.style.borderBottomColor='#2c4a52'" onmouseout="this.style.color='#2c4a52'; this.style.borderBottomColor='#c5ecf2'">
-          Link to Paper 📝
+      
+      <br><br>
+      <a href="https://github.com/childmindresearch/graphomotor_cmi" target="_blank" style="display: inline-flex; align-items: center; color: #2c4a52; font-weight: 600; text-decoration: none; border-bottom: 2px solid #c5ecf2; padding-bottom: 2px; transition: color 0.2s ease;" onmouseover="this.style.color='#4a7c8a'; this.style.borderBottomColor='#2c4a52'" onmouseout="this.style.color='#2c4a52'; this.style.borderBottomColor='#c5ecf2'">
+        Link to Paper 🐙
+      </a>
     </div>
     
     <div class="card-meta">
