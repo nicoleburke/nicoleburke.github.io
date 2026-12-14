@@ -1,0 +1,220 @@
+/* assets/css/portfolio.css
+   Styles for the home page (hm-*) and Work page (wk-*).
+   Palette comes from your existing site: deep teal text, soft cyan accent. */
+
+:root {
+  --pf-ink: #1c3238;
+  --pf-teal: #2c4a52;
+  --pf-mid: #4a7c8a;
+  --pf-pale: #c5ecf2;
+  --pf-wash: #f3f9fa;
+  --pf-line: #d3e2e6;
+  --pf-muted: #5b6f75;
+  --pf-serif: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+}
+
+[hidden] { display: none !important; }
+
+/* ---------- Shared ---------- */
+
+.hm-hero, .hm-section, .hm-facts, .hm-close, .wk-page {
+  max-width: 1040px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.hm-section__title, .wk-tier__title {
+  font-family: var(--pf-serif);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--pf-ink);
+  margin: 0 0 1.25rem;
+}
+
+a:focus-visible, button:focus-visible {
+  outline: 3px solid var(--pf-mid);
+  outline-offset: 2px;
+}
+
+/* ---------- Home: hero ---------- */
+
+.hm-hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: center;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.hm-hero__name {
+  font-family: var(--pf-serif);
+  font-size: clamp(2.4rem, 6vw, 3.6rem);
+  line-height: 1.05;
+  color: var(--pf-ink);
+  margin: 0 0 0.75rem;
+}
+
+.hm-hero__lead {
+  font-family: var(--pf-serif);
+  font-size: clamp(1.25rem, 2.6vw, 1.6rem);
+  line-height: 1.3;
+  color: var(--pf-teal);
+  margin: 0 0 1.25rem;
+}
+
+.hm-hero__body {
+  max-width: 38rem;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--pf-ink);
+}
+
+.hm-hero__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+
+.hm-hero__photo {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+  justify-self: center;
+  border: 6px solid var(--pf-pale);
+}
+
+.hm-btn {
+  display: inline-block;
+  padding: 0.7rem 1.3rem;
+  border: 2px solid var(--pf-teal);
+  border-radius: 4px;
+  color: var(--pf-teal);
+  font-weight: 600;
+  text-decoration: none;
+}
+.hm-btn:hover { background: var(--pf-wash); }
+.hm-btn--primary { background: var(--pf-teal); color: #fff; }
+.hm-btn--primary:hover { background: var(--pf-ink); border-color: var(--pf-ink); color: #fff; }
+
+@media (min-width: 800px) {
+  .hm-hero { grid-template-columns: 1.6fr 1fr; }
+  .hm-hero__photo { justify-self: end; }
+}
+
+/* ---------- Home: sections ---------- */
+
+.hm-section { padding-top: 2rem; padding-bottom: 2rem; }
+
+.hm-three { display: grid; grid-template-columns: 1fr; gap: 1.75rem; }
+.hm-three h3 { font-family: var(--pf-serif); font-size: 1.15rem; margin: 0 0 0.4rem; }
+.hm-three h3 a { color: var(--pf-teal); text-decoration-color: var(--pf-pale); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.hm-three p { margin: 0; line-height: 1.6; color: var(--pf-ink); }
+
+@media (min-width: 800px) {
+  .hm-three { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
+}
+
+.hm-more { margin-top: 1.5rem; font-weight: 600; }
+.hm-more a { color: var(--pf-teal); }
+
+.hm-facts { padding-top: 1rem; padding-bottom: 1rem; }
+.hm-facts ul {
+  list-style: none;
+  margin: 0;
+  padding: 1.1rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 2rem;
+  border-top: 1px solid var(--pf-line);
+  border-bottom: 1px solid var(--pf-line);
+  color: var(--pf-muted);
+  font-size: 0.95rem;
+}
+
+.hm-close { padding-top: 2.5rem; padding-bottom: 4rem; }
+.hm-close h2 { font-family: var(--pf-serif); font-size: 1.6rem; line-height: 1.25; max-width: 34rem; color: var(--pf-ink); margin: 0 0 0.75rem; }
+.hm-close a { color: var(--pf-teal); font-weight: 600; }
+
+/* ---------- Project cards (home + Work) ---------- */
+
+.wk-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem 2.5rem;
+}
+
+@media (min-width: 760px) {
+  .wk-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+.wk-card {
+  border-top: 3px solid var(--pf-pale);
+  padding-top: 0.9rem;
+}
+
+.wk-card--additional { border-top-width: 2px; border-top-color: var(--pf-line); }
+
+.wk-card__title { font-family: var(--pf-serif); font-size: 1.2rem; line-height: 1.25; margin: 0 0 0.25rem; }
+.wk-card__title a { color: var(--pf-ink); text-decoration: none; }
+.wk-card__title a:hover { color: var(--pf-mid); text-decoration: underline; text-underline-offset: 3px; }
+
+.wk-card__area { margin: 0 0 0.6rem; font-size: 0.85rem; color: var(--pf-muted); }
+
+.wk-card__headline { margin: 0 0 0.6rem; line-height: 1.55; color: var(--pf-ink); }
+
+.wk-card__metric {
+  margin: 0 0 0.8rem;
+  padding-left: 0.75rem;
+  border-left: 3px solid var(--pf-mid);
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--pf-teal);
+}
+
+.wk-card__tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.wk-card__tags li {
+  margin: 0;
+  padding: 0.15rem 0.55rem;
+  background: var(--pf-wash);
+  border: 1px solid var(--pf-line);
+  border-radius: 3px;
+  font-size: 0.8rem;
+  color: var(--pf-teal);
+}
+
+/* ---------- Work page ---------- */
+
+.wk-page { padding-top: 2rem; padding-bottom: 4rem; }
+.wk-intro { max-width: 40rem; font-size: 1.1rem; line-height: 1.6; margin: 0 0 1.5rem; color: var(--pf-ink); }
+
+.wk-filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2.5rem; }
+
+.wk-chip {
+  padding: 0.45rem 0.95rem;
+  border: 1.5px solid var(--pf-teal);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--pf-teal);
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.wk-chip:hover { background: var(--pf-wash); }
+.wk-chip[aria-pressed="true"] { background: var(--pf-teal); color: #fff; }
+
+.wk-empty { color: var(--pf-muted); margin-bottom: 2rem; }
+
+.wk-tier { margin-bottom: 3rem; }
+
+.wk-grid--compact { gap: 1.5rem 2.5rem; }
+.wk-grid--compact .wk-card__title { font-size: 1.05rem; }
+.wk-grid--compact .wk-card__headline { font-size: 0.95rem; }
+
+.wk-tools { list-style: none; margin: 0; padding: 0; }
+.wk-tools li { margin: 0; padding: 0.8rem 0; border-top: 1px solid var(--pf-line); line-height: 1.5; }
+.wk-tools li:last-child { border-bottom: 1px solid var(--pf-line); }
+.wk-tools a { font-weight: 700; color: var(--pf-teal); margin-right: 0.6rem; }
+.wk-tools span { color: var(--pf-muted); }

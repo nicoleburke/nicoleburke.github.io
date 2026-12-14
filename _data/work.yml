@@ -1,0 +1,116 @@
+# _data/work.yml
+# One entry per project. Both index.md and work.md read this file.
+#
+# area:  research | analytics | systems | ai      (one per project; drives the filter)
+# tier:  featured | additional | tools
+# home:  true to show on the home page (keep this to 4)
+# url:   where the card links. For now these point at your existing pages;
+#        swap each one for its own case study page as you write them.
+# external: true if url leaves your site (opens in a new tab)
+# metric: optional one-line outcome. Only state what you can back up.
+#
+# Items marked TODO need a real number or a decision from you.
+
+- id: marketing-optimization
+  title: "Marketing Optimization"
+  headline: "Estimated the causal effect of an opt-in budget plan across about 500 locations without randomization."
+  metric: "No overall lift; regional differences shaped the rollout recommendation."
+  area: analytics
+  tier: featured
+  home: true
+  tags: [R, Propensity score matching, Regression]
+  url: /industry_research/
+
+- id: research-data-platform
+  title: "Research Data Platform"
+  headline: "Unified six research projects into one relational database, with an automated pipeline that checks data quality as it comes in."
+  metric: "Analysis turnaround dropped from 8 weeks to 2 across 3,000+ participants."
+  area: systems
+  tier: featured
+  home: true
+  tags: [SQL, Python, ETL, Data quality]
+  url: /researchinfrastructure/
+
+- id: stimulus-software
+  title: "Custom Stimulus Presentation Software"
+  headline: "Replaced an off-the-shelf research tool with custom Python software that runs at sites in New York, South Africa, and Brazil."
+  metric: "Built-in event markers cut post-processing time."  # TODO: add hours saved and measured timing precision
+  area: systems
+  tier: featured
+  home: false
+  tags: [Python, Pygame, Research instrumentation]
+  url: /researchinfrastructure/
+  # GitHub: https://github.com/childmindresearch/graphomotor_cmi
+
+- id: employee-sentiment
+  title: "Sentiment Analysis for Open-Ended Employee Surveys"
+  headline: "Built a pipeline that uses an open-source LLM to code sentiment in free-text survey responses, with no fine-tuning needed."
+  metric: ""  # TODO: add accuracy against hand-coded labels, even on a subsample
+  area: ai
+  tier: featured
+  home: true
+  tags: [Python, Hugging Face, NLP]
+  url: https://github.com/nicoleburke/employee_sentiment_analysis
+  external: true
+
+- id: nlp-classification
+  title: "LLM Classification Pipeline for Language Data"
+  headline: "Used the ChatGPT API to classify utterance-level language data, replacing months of manual coding."
+  metric: "77% accuracy against human-coded benchmarks; manual processing time cut from 4 months to 2."  # TODO: add the human-human agreement for context
+  area: ai
+  tier: featured
+  home: false
+  tags: [R, ChatGPT API, Prompt engineering]
+  url: /aiprojects/
+
+- id: network-size-pt
+  title: "Children's Social Networks and Perspective-Taking"
+  headline: "Showed that children with larger social networks perform better on visual perspective-taking, controlling for age."
+  metric: "Published in Frontiers in Developmental Psychology, 2023."
+  area: research
+  tier: featured
+  home: true
+  tags: [R, Social network analysis, Survey design]
+  url: /academic_research/
+
+- id: product-benchmarking
+  title: "Product Benchmarking for an Actigraphy Package"
+  headline: "Led two analysts in benchmarking an internal Python package against industry-standard sleep software, then presented the results to executive leadership."
+  area: analytics
+  tier: additional
+  tags: [Python, Technical benchmarking]
+  url: /industry_research/
+
+- id: network-diversity
+  title: "Network Diversity and Racial Bias"
+  headline: "Examined how children's neighborhood and social network diversity relate to how they explain racial inequality."
+  area: research
+  tier: additional
+  tags: [R, Qualtrics, Census data]
+  url: https://psycnet.apa.org/manuscript/2024-14484-001.pdf
+  external: true
+
+- id: ai-eval
+  title: "AI Evaluation Dataset"
+  headline: "Wrote 20 to 25 expert-level questions to test whether language models understand cognitive development concepts or only match surface patterns."
+  area: ai
+  tier: additional
+  tags: [Evaluation design, Prompt engineering]
+  url: /aiprojects/
+
+- id: choir-app
+  title: "Choir Practice Playlist App"
+  headline: "Built a working R Shiny prototype in about 30 minutes with Claude so my choir director could react to something real."
+  area: ai
+  tier: additional
+  tags: [R Shiny, AI prototyping]
+  url: https://nicoleburke.shinyapps.io/choir_app_r/
+  external: true
+
+- id: aoianalysis
+  title: "aoianalysis"
+  headline: "R package that simplifies area-of-interest analysis of raw Tobii eye-tracking data."
+  tier: tools
+  tags: [R]
+  url: https://github.com/nicoleburke/aoianalysis
+  external: true

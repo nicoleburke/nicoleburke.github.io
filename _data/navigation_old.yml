@@ -1,0 +1,15 @@
+# main links
+main:
+  - title: "About Me"
+    url: /aboutme/
+  - title: "Industry Projects"
+    url: /industry_research/
+  - title: "Academic Work"
+    url: /academic_research/
+  - title: "Research Infrastructure"
+    url: /researchinfrastructure/
+  #- title: "aoianalysis"
+    #url: /aoianalysis/
+  #- title: "Data Projects"
+    #url: /dataprojects/
+

@@ -1,0 +1,33 @@
+{% comment %}
+  _includes/work-card.html
+  Usage: {% include work-card.html item=project %}
+  Optional: show_area=true prints the focus area under the title.
+{% endcomment %}
+{% assign p = include.item %}
+{% assign is_external = p.external | default: false %}
+{% assign area_labels = "research:Research and measurement|analytics:Analytics and causal inference|systems:Data systems|ai:Applied AI" | split: "|" %}
+
+<article class="wk-card wk-card--{{ p.tier }}" data-area="{{ p.area }}">
+  <h3 class="wk-card__title">
+    <a href="{{ p.url | relative_url }}"{% if is_external %} target="_blank" rel="noopener"{% endif %}>{{ p.title }}</a>
+  </h3>
+
+  {% if include.show_area and p.area %}
+    {% for pair in area_labels %}
+      {% assign kv = pair | split: ":" %}
+      {% if kv[0] == p.area %}<p class="wk-card__area">{{ kv[1] }}</p>{% endif %}
+    {% endfor %}
+  {% endif %}
+
+  <p class="wk-card__headline">{{ p.headline }}</p>
+
+  {% if p.metric and p.metric != "" %}
+    <p class="wk-card__metric">{{ p.metric }}</p>
+  {% endif %}
+
+  {% if p.tags %}
+    <ul class="wk-card__tags" aria-label="Methods and tools">
+      {% for t in p.tags %}<li>{{ t }}</li>{% endfor %}
+    </ul>
+  {% endif %}
+</article>

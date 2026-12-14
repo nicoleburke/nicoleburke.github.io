@@ -1,15 +1,16 @@
-# main links
-main:
-  - title: "About Me"
-    url: /aboutme/
-  - title: "Industry Projects"
-    url: /industry_research/
-  - title: "Academic Work"
-    url: /academic_research/
-  - title: "Research Infrastructure"
-    url: /researchinfrastructure/
-  #- title: "aoianalysis"
-    #url: /aoianalysis/
-  #- title: "Data Projects"
-    #url: /dataprojects/
+# _data/navigation.yml
+# Minimal Mistakes reads the "main" list for the top bar.
+# Put your resume PDF at assets/files/nicole-burke-resume.pdf
+# and swap in a personal email address (not your CMI one).
 
+main:
+  - title: "Work"
+    url: /work/
+  - title: "Publications"
+    url: /publications/
+  - title: "About"
+    url: /about/
+  - title: "Resume"
+    url: /assets/files/nicole-burke-resume.pdf
+  - title: "Contact"
+    url: "mailto:you@yourdomain.com"
