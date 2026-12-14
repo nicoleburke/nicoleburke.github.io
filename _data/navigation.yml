@@ -2,9 +2,9 @@
 main:
   - title: "About Me"
     url: /aboutme/
-  - title: "Industry Research Projects"
+  - title: "Industry Projects"
     url: /industry_research/
-  - title: "Academic Research Projects"
+  - title: "Academic Work"
     url: /academic_research/
   - title: "Research Infrastructure"
     url: /researchinfrastructure/

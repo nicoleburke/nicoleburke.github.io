@@ -11,7 +11,8 @@ layout: splash
     <div class="card-title">Network Diversity Relates to Racial Bias</div>
     
     <div class="card-body">
-      Demonstrated how micro-level social structures interact with macro-level environmental demographics to shape systemic cognitive frameworks and biases. This research reveals that human attitudes cannot be predicted by geographic diversity alone; social networks provide a fine-grained analysis that highlights the importance of exploring enviornments at both the micro- and macro-levels.This project showcases an advanced capability to analyze complex, multi-layered human ecosystems, translating abstract behavioral concepts into rigorous, data-driven insights directly applicable to workplace culture and user demographics.
+      <a href="https://psycnet.apa.org/manuscript/2024-14484-001.pdf" target="_blank" style="display: inline-flex; align-items: center; color: #2c4a52; font-weight: 600; text-decoration: none; border-bottom: 2px solid #c5ecf2; padding-bottom: 2px; transition: color 0.2s ease;" onmouseover="this.style.color='#4a7c8a'; this.style.borderBottomColor='#2c4a52'" onmouseout="this.style.color='#2c4a52'; this.style.borderBottomColor='#c5ecf2'">
+        Link to Paper 📝
     </div>
     
     <div class="card-meta">
@@ -26,7 +27,7 @@ layout: splash
   <div class="card-detail">
     <div class="detail-row">
       <span class="detail-label">The Question</span>
-      <span class="detail-value">Does children's network and neighborhood diversity relate to their racial bias and how they conceptualize systemic inequalities?</span>
+      <span class="detail-value">Does children's network and neighborhood diversity relate to their racial bias and how they think about systemic inequalities?</span>
     </div>
     <div class="detail-row">
       <span class="detail-label">What I Did</span>
@@ -46,7 +47,8 @@ layout: splash
   <div class="card-title">Social Network Size Predicts Perspective-Taking</div>
     
     <div class="card-body">
-      Investigated how social network properties, in particular social network size, relates to visual perspective-taking (PT) capabilities. We found that children in larger social networks demonstrated superior PT skills, which validates the <strong>Social Brain Hypothesis</strong>. While these findings are correlational and it is impossible to determine a causal effect, they suggest that the enviornment does play a role in shaping children's early socio-cognitive skills.
+        <a href="https://www.frontiersin.org/journals/developmental-psychology/articles/10.3389/fdpys.2023.1221056/full?utm_source=F-NTF&utm_medium=EMLX&utm_campaign=PRD_FEOPS_20170000_ARTICLE" target="_blank" style="display: inline-flex; align-items: center; color: #2c4a52; font-weight: 600; text-decoration: none; border-bottom: 2px solid #c5ecf2; padding-bottom: 2px; transition: color 0.2s ease;" onmouseover="this.style.color='#4a7c8a'; this.style.borderBottomColor='#2c4a52'" onmouseout="this.style.color='#2c4a52'; this.style.borderBottomColor='#c5ecf2'">
+          Link to Paper 📝
     </div>
     
     <div class="card-meta">
