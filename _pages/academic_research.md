@@ -11,7 +11,6 @@ layout: splash
     <div class="card-title">Network Diversity Relates to Racial Bias</div>
     
     <div class="card-body">
-      Does this need something here to work?
       <a href="https://psycnet.apa.org/manuscript/2024-14484-001.pdf" target="_blank" style="display: inline-flex; align-items: center; color: #2c4a52; font-weight: 600; text-decoration: none; border-bottom: 2px solid #c5ecf2; padding-bottom: 2px; transition: color 0.2s ease;" onmouseover="this.style.color='#4a7c8a'; this.style.borderBottomColor='#2c4a52'" onmouseout="this.style.color='#2c4a52'; this.style.borderBottomColor='#c5ecf2'">
         Link to Paper 📝
       </a>
@@ -49,7 +48,6 @@ layout: splash
     <div class="card-title">Social Network Size Predicts Perspective-Taking</div>
     
     <div class="card-body">
-     testing
       <a href="https://www.frontiersin.org/articles/10.3389/fdpys.2023.1221056/full" target="_blank" style="display: inline-flex; align-items: center; color: #2c4a52; font-weight: 600; text-decoration: none; border-bottom: 2px solid #c5ecf2; padding-bottom: 2px; transition: color 0.2s ease;" onmouseover="this.style.color='#4a7c8a'; this.style.borderBottomColor='#2c4a52'" onmouseout="this.style.color='#2c4a52'; this.style.borderBottomColor='#c5ecf2'">
         Link to Paper 📝
       </a>
