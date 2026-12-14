@@ -2,10 +2,10 @@
 main:
   - title: "About Me"
     url: /aboutme/
-  - title: "Research Projects"
-    url: /research/
-  - title: "AI Projects"
-    url: /aiprojects/
+  - title: "Industry Research Projects"
+    url: /industry_research/
+  - title: "Academic Research Projects"
+    url: /academic_research/
   - title: "Research Infrastructure"
     url: /researchinfrastructure/
   #- title: "aoianalysis"

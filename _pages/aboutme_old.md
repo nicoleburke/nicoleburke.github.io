@@ -5,6 +5,9 @@ layout: single
 ---
 ## About Me
 
+I am a psychology PhD with over 10 years of rigious 
+
+
 I am a postdoctoral associate at New York University working with [Dr. Marjorie Rhodes](http://kidconcepts.org/). During my doctoral training, I developed *The Child Social Network Questionnaire*, which is a method that can be used to capture and describe infants' and young children's early social networks. I argue that social networks are an excellent method to capture and describe children's early social experience and developmental psychologists can harness the power of Social Network Analysis to generate questions about how early social experience relates to social cognitive development. 
 
 Feel free to contact me at [nburke@nyu.edu](mailto:nburke@nyu.edu) or click [here](https://nicoleburke.github.io/research/) to learn more about my research. 
