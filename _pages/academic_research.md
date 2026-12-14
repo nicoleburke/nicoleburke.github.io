@@ -1,6 +1,6 @@
 ---
 title: ""
-permalink: /academicresearch/
+permalink: /academic_research/
 layout: splash
 ---
 ## Select Academic Research
